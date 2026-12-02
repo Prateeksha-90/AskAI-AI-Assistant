@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AskAI - AI Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">✦</div>
+            <span>AskAI</span>
+        </div>
+
+        <button class="new-chat-btn" id="newChatBtn">
+            <span>＋</span>
+            New Chat
+        </button>
+
+        <div class="sidebar-section">
+            <p class="section-title">QUICK TOOLS</p>
+
+            <button class="tool-btn" data-question="Help me understand this topic in simple words">
+                <span>📚</span>
+                Study Help
+            </button>
+
+            <button class="tool-btn" data-question="Help me solve this coding problem">
+                <span>💻</span>
+                Coding
+            </button>
+
+            <button class="tool-btn" data-question="Solve this maths problem step by step">
+                <span>🧮</span>
+                Mathematics
+            </button>
+
+            <button class="tool-btn" data-question="Help me write a professional email">
+                <span>✍️</span>
+                Writing
+            </button>
+        </div>
+
+        <div class="sidebar-bottom">
+            <button class="sidebar-link" id="themeBtn">
+                <span>🌙</span>
+                Dark Mode
+            </button>
+
+            <button class="sidebar-link">
+                <span>⚙️</span>
+                Settings
+            </button>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN AREA -->
+    <main class="main">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <div class="mobile-menu" id="mobileMenu">
+                ☰
+            </div>
+
+            <div>
+                <h1>AI Assistant</h1>
+                <p>Ask anything. Learn anything.</p>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                AI Online
+            </div>
+
+        </header>
+
+
+        <!-- CHAT AREA -->
+        <section class="chat-container" id="chatContainer">
+
+            <!-- WELCOME SCREEN -->
+            <div class="welcome" id="welcomeScreen">
+
+                <div class="welcome-icon">
+                    ✦
+                </div>
+
+                <h2>How can I help you today?</h2>
+
+                <p>
+                    Ask me anything — study questions, coding,
+                    maths, writing and more.
+                </p>
+
+                <div class="suggestions">
+
+                    <button class="suggestion-card"
+                        data-question="Explain Artificial Intelligence in simple words">
+                        <span>🤖</span>
+                        <strong>Explain AI</strong>
+                        <small>in simple words</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                        data-question="Give me a simple Python program for beginners">
+                        <span>💻</span>
+                        <strong>Learn Coding</strong>
+                        <small>with examples</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                        data-question="Explain this maths concept step by step">
+                        <span>🧮</span>
+                        <strong>Solve Maths</strong>
+                        <small>step by step</small>
+                    </button>
+
+                    <button class="suggestion-card"
+                        data-question="Write a professional email for me">
+                        <span>✍️</span>
+                        <strong>Writing Help</strong>
+                        <small>emails & more</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INPUT AREA -->
+        <section class="input-area">
+
+            <div class="input-box">
+
+                <textarea
+                    id="userInput"
+                    placeholder="Ask anything..."
+                    rows="1"
+                    autocomplete="off">
+                </textarea>
+
+                <div class="input-actions">
+
+                    <div class="left-actions">
+
+                        <button class="icon-btn" id="attachBtn" title="Attach file">
+                            📎
+                        </button>
+
+                        <button class="icon-btn" id="micBtn" title="Voice input">
+                            🎤
+                        </button>
+
+                        <input
+                            type="file"
+                            id="fileInput"
+                            accept=".pdf,.txt,.png,.jpg,.jpeg"
+                            hidden>
+
+                    </div>
+
+                    <button class="send-btn" id="sendBtn">
+                        <span>Send</span>
+                        <span>➤</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p class="disclaimer">
+                AskAI can make mistakes. Always verify important information.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
